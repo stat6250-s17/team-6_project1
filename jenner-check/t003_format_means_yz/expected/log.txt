@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA homicide_analytic_file
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote homicide_analytic_file (24 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What is the distribution of Perpetrator age look like for male perpetrators compare to that of female?.
+NOTE: Option TITLE2 changed to Rationale: This would help to determine the relationship between the age groups of male perpetrators and female perpetrators..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, it shows that in the similar age range, there are much more male perpetrators than female perpetrators..
+NOTE: Option FOOTNOTE2 changed to At the age range from 35 to 50, it obtains the most perpetrators both for male and female ..
+NOTE: Option FOOTNOTE3 changed to In addition, more analysis is needed for the group with value Unknown because it has about 31.1% counts out of the whole dateset..
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT perpetrator_age_bin defined (4 ranges).
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: What is the relationship between victim race and the number of incidents?.
+NOTE: Option TITLE2 changed to Rational: It helps us to learn if it appears more victims in some particular races than the other..
+NOTE: Option FOOTNOTE1 changed to The output shows that there is more white victims than black victims..
+NOTE: Option FOOTNOTE2 changed to The output shows that the Native American and Alaska Native has the least victims (incidents)..
+NOTE: Option FOOTNOTE3 changed to More observation needed to be applied to the dataset to analysis the missing data (unknown)..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: What is the distribution of the counts of perpetrator corresponding to each state?.
+NOTE: Option TITLE2 changed to Rationale: This should help identify the relationship between the states (location) and the perpetrator count..
+NOTE: Option FOOTNOTE1 changed to The maximum count for perpetrator is 10 in New Jersey and Florida..
+NOTE: Option FOOTNOTE2 changed to More observation should be applied to the missing data because there are some states that have much less observationsthan the other states..
+NOTE: Option FOOTNOTE3 changed to We need to clean out the outliers to fit the model better..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

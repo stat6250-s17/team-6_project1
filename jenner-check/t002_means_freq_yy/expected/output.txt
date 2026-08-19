@@ -1,0 +1,93 @@
+                            Research Question: Are victims more likely to be male or female?
+Rationale: Nowadays, it is widely believed that females are weaker than males, I would like to see the dataset shows the numbers of male victims and female victims. Also, is there any trend between the gender and age.
+
+                                                  The MEANS Procedure
+
+ Variable          Minimum   Lower Quartile         Median   Upper Quartile        Maximum
+ -----------------------------------------------------------------------------------------
+ Victim_Age      1.0000000       17.5000000     28.0000000       37.0000000     60.0000000
+ -----------------------------------------------------------------------------------------
+
+
+Based on the above output, there are the number of male victims, female victims and unknown.
+Moreover, we can see that the number of male victims (that is 50,678) is extremely higher than the number of female victims (that is 14,741).
+                            Research Question: Are victims more likely to be male or female?
+Rationale: Nowadays, it is widely believed that females are weaker than males, I would like to see the dataset shows the numbers of male victims and female victims. Also, is there any trend between the gender and age.
+
+                                                   The FREQ Procedure
+
+Table of Victim_Sex by Victim_Age
+
+Frequency
+
+Victim_Sex |q1 victim age |q2 victim age |q3 victim age |q4 victim age |         Total
+-----------+--------------+--------------+--------------+--------------+--------------
+Female     |            3 |            3 |            3 |            0 |             9
+-----------+--------------+--------------+--------------+--------------+--------------
+Male       |            6 |            1 |            4 |            4 |            15
+-----------+--------------+--------------+--------------+--------------+--------------
+Total      |            9 |            4 |            7 |            4 |            24
+
+
+Based on the above output, there are the number of male victims, female victims and unknown.
+Moreover, we can see that the number of male victims (that is 50,678) is extremely higher than the number of female victims (that is 14,741).
+                                Research Question: What are the top three weapons used?
+Rationale: This should help identify the most commonly used weapon. It could help the police to strengthen risk prevention, and the weapon management and control shall be strengthened.
+
+
+Based on the above output, there are top three weapons used that are handgun, knife and blunt object.
+Moreover, we can see that the percentage of weapons used, the percentage of handgun is over half of all weapons used.
+                                Research Question: What are the top three weapons used?
+Rationale: This should help identify the most commonly used weapon. It could help the police to strengthen risk prevention, and the weapon management and control shall be strengthened.
+
+
+      Weapon  COUNT   PERCENT
+------------  -----  --------
+Handgun           9   37.5000
+Blunt_Object      6   25.0000
+Knife             4   16.6667
+
+... 4 more observations (showing 3 of 7)
+
+
+Based on the above output, there are top three weapons used that are handgun, knife and blunt object.
+Moreover, we can see that the percentage of weapons used, the percentage of handgun is over half of all weapons used.
+                Research Question: What the percentage of the perpetrator who is less than 18 years old?
+Rationale: The tendency of young aged crimes committed by juveniles has become a hot topic for the media, I would like to see the overall and trend to verify an increase in juvenile delinquency.
+
+                                                  The MEANS Procedure
+
+ Variable               Minimum   Lower Quartile         Median   Upper Quartile        Maximum
+ ----------------------------------------------------------------------------------------------
+ Perpetrator_Age      0.0000000       12.0000000     20.0000000       29.5000000     47.0000000
+ ----------------------------------------------------------------------------------------------
+
+
+Based on the above output, the number of perpetrators who under 18 years old and over 18 years old.
+Moreover, we can see that the number and percentage of perpetrators who under 18 years old (that is 2,750, 4.2%), and the number and percentage of perpetrators who over 18 years old (that is 38,541, 58.81%)
+                Research Question: What the percentage of the perpetrator who is less than 18 years old?
+Rationale: The tendency of young aged crimes committed by juveniles has become a hot topic for the media, I would like to see the overall and trend to verify an increase in juvenile delinquency.
+
+                                                   The FREQ Procedure
+
+Table of Perpetrator_Sex by Perpetrator_Age
+
+Frequency
+Percent
+
+Perpetrator_Sex |         0 |   under18 |    over18 |      Total
+----------------+-----------+-----------+-----------+-----------
+Female          |         0 |         1 |         1 |          2
+                |      0.00 |      4.17 |      4.17 |       8.33
+----------------+-----------+-----------+-----------+-----------
+Male            |         0 |         3 |        14 |         17
+                |      0.00 |     12.50 |     58.33 |      70.83
+----------------+-----------+-----------+-----------+-----------
+Unknown         |         5 |         0 |         0 |          5
+                |     20.83 |      0.00 |      0.00 |      20.83
+----------------+-----------+-----------+-----------+-----------
+Total           |         5 |         4 |        15 |         24
+
+
+Based on the above output, the number of perpetrators who under 18 years old and over 18 years old.
+Moreover, we can see that the number and percentage of perpetrators who under 18 years old (that is 2,750, 4.2%), and the number and percentage of perpetrators who over 18 years old (that is 38,541, 58.81%)

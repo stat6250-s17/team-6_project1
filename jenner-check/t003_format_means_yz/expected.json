@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T00:47:26.652765Z",
+  "_captured_run_id": "r_363946c7a94944fc96bf5f7dc6bc1691",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote homicide_analytic_file (24 rows, 19 columns)",
+    "PROC FORMAT library=WORK",
+    "PROC MEANS statement used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,69 @@
+Research Question: What is the distribution of Perpetrator age look like for male perpetrators compare to that of female?
+Rationale: This would help to determine the relationship between the age groups of male perpetrators and female perpetrators.
+
+                                                   The FREQ Procedure
+
+Table of Perpetrator_Sex by Perpetrator_Age
+
+Frequency
+Percent
+
+Perpetrator_Sex |Teenager perpetrator age |   Adult perpetrator age |  Midage perpetrator age |                    Total
+----------------+-------------------------+-------------------------+-------------------------+-------------------------
+Female          |                       1 |                       0 |                       1 |                        2
+                |                    4.17 |                    0.00 |                    4.17 |                     8.33
+----------------+-------------------------+-------------------------+-------------------------+-------------------------
+Male            |                       4 |                       9 |                       4 |                       17
+                |                   16.67 |                   37.50 |                   16.67 |                    70.83
+----------------+-------------------------+-------------------------+-------------------------+-------------------------
+Unknown         |                       5 |                       0 |                       0 |                        5
+                |                   20.83 |                    0.00 |                    0.00 |                    20.83
+----------------+-------------------------+-------------------------+-------------------------+-------------------------
+Total           |                      10 |                       9 |                       5 |                       24
+
+
+Based on the above output, it shows that in the similar age range, there are much more male perpetrators than female perpetrators.
+At the age range from 35 to 50, it obtains the most perpetrators both for male and female .
+In addition, more analysis is needed for the group with value Unknown because it has about 31.1% counts out of the whole dateset.
+              Research Question: What is the relationship between victim race and the number of incidents?
+           Rational: It helps us to learn if it appears more victims in some particular races than the other.
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : Incident
+
+                           N
+      Victim_Race        Obs        Minimum      Lower Quartile         Median      Upper Quartile        Maximum
+      -----------------------------------------------------------------------------------------------------------
+      Asian                2      1.0000000           1.0000000      1.0000000           1.0000000      1.0000000
+      Black                7      1.0000000           1.0000000      1.0000000           1.0000000      1.0000000
+      Native_American      1      1.0000000           1.0000000      1.0000000           1.0000000      1.0000000
+      White               14      1.0000000           1.0000000      1.0000000           1.0000000      2.0000000
+      -----------------------------------------------------------------------------------------------------------
+
+
+The output shows that there is more white victims than black victims.
+The output shows that the Native American and Alaska Native has the least victims (incidents).
+More observation needed to be applied to the dataset to analysis the missing data (unknown).
+         Research Question: What is the distribution of the counts of perpetrator corresponding to each state?
+     Rationale: This should help identify the relationship between the states (location) and the perpetrator count.
+
+                                                  The MEANS Procedure
+
+                                         Analysis Variable : Perpetrator_Count
+
+                         N
+         State         Obs        Minimum      Lower Quartile         Median      Upper Quartile        Maximum
+         ------------------------------------------------------------------------------------------------------
+         Alaska          2      0.0000000           0.0000000      0.5000000           1.0000000      1.0000000
+         Arizona         2      0.0000000           0.0000000      0.0000000           0.0000000      0.0000000
+         California      4      0.0000000           0.0000000      1.0000000           3.0000000      4.0000000
+         Florida         6      0.0000000           0.0000000      0.0000000           1.0000000      1.0000000
+         Illinois        6      0.0000000           0.0000000      0.0000000           0.0000000      0.0000000
+         NewJersey       4      0.0000000           0.0000000      0.5000000           2.0000000      3.0000000
+         ------------------------------------------------------------------------------------------------------
+
+
+The maximum count for perpetrator is 10 in New Jersey and Florida.
+More observation should be applied to the missing data because there are some states that have much less observationsthan the other states.
+We need to clean out the outliers to fit the model better.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_format_means_yz",
+  "source_file": "STAT6250-02_s17-team-6_project1_data_analysis_by_YZ.sas",
+  "source_blob_sha": "3195c15d0fd746b23452997fe44f4970fae6ef40",
+  "source_commit": "d7cf34134d5d5fc6febdfb5e7ea59030867df13c",
+  "notes": "PROC FORMAT with a 4-bucket age-range binning + PROC FREQ cross-tab, then two PROC MEANS calls with a CLASS statement (by Victim_Race, then by State), from the YZ analysis script. Original script's OS `X cd` command and %include of data_preparation.sas (PROC HTTP + PROC IMPORT of Homicide_2000-2014.xls) were replaced in autoexec.sas with an inline DATA step of invented sample rows matching the same retained-column schema. All titles/footnotes/PROC steps in script.sas are unmodified from source."
+}
