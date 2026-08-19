@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_cy",
+  "source_file": "STAT6250-02_s17-team-6_project1_data_analysis_by_CY.sas",
+  "source_blob_sha": "79961c1ddb4e1dff6d36f5df076ce592cd3fe695",
+  "source_commit": "d7cf34134d5d5fc6febdfb5e7ea59030867df13c",
+  "notes": "Three PROC FREQ two-way tables (State*Crime_Solved, Weapon*Victim_Sex, Victim_Race*Crime_Solved) from the CY analysis script. Original script's OS `X cd` command and %include of data_preparation.sas (which does PROC HTTP + PROC IMPORT of Homicide_2000-2014.xls) were replaced with an inline DATA step of invented sample rows matching the same retained-column schema; the DATA step is kept in script.sas itself (autoexec.sas carries only options obs=100 and explanatory comments) so this bundle also runs standalone via /v1/quick with no autoexec. All titles/footnotes/PROC steps in script.sas are unmodified from source."
+}

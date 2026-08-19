@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA homicide_analytic_file
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote homicide_analytic_file (24 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Quesiton: Which state has the most number of homicides from 2000-2004?.
+NOTE: Option TITLE2 changed to Rationale: This should reveal which state is has a murder rate problem..
+NOTE: Option FOOTNOTE1 changed to California has the most number of homicides from 2000-2004..
+NOTE: Option FOOTNOTE2 changed to However, the number of crimes solved vs. not solved is something to note. 60% of the crimes are solved in California but only 48% of crimes in Illnois are solved..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: How many homicides involving males vs. females uses guns as the weapon?.
+NOTE: Option TITLE2 changed to Rationale: This should give insights to if there is a particular link between use of guns in homicides and the sex of the victim..
+NOTE: Option FOOTNOTE1 changed to The number of incidences involving a male victim and a gun is about 6x greater than number of incidences involving a female victim and a gun.
+NOTE: Option FOOTNOTE2 changed to The stats is very eye-opening. A follow-up analysis would be to see if the perpetrator is more likely to be male or female when the weapon is a gun. I would hypothesis that it is likely male..
+NOTE: Option FOOTNOTE3 changed to Another follow-up question is what weapon is more prominent when it involves the female sex..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: How many crimes are solved among the different groups of victims by race/ethnicity?.
+NOTE: Option TITLE2 changed to Rationale: This will show  if the rate of crimes solve for minorities are lower or highest than that of white victims..
+NOTE: Option FOOTNOTE1 changed to The output shows that about 80% of homicides involving victims that are white are solved while only 63% of homicides involving victims that are black are solved..
+NOTE: Option FOOTNOTE2 changed to The results shows the stark reality of racial issues in the country. A follow-up analysis would be to understand why this is. Is there any information in the data to suggest any differences other than race..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
